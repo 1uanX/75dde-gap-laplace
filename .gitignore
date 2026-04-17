@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+.edge-tmp/
+.edge-tmp2/
+
+artifacts/datasets/
+artifacts/checkpoints/*.pt
+
+page*.png
+page*_v2.png
+page*_table.txt
+paper.pdf
+paper_fulltext.txt
+
+*.log

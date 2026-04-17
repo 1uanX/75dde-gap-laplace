@@ -1,0 +1,859 @@
+{
+  "experiment_1": {
+    "name": "experiment_1",
+    "description": "Single-function radar sorting without homotypic emitters.",
+    "targets": [
+      {
+        "label": 1,
+        "modes": [
+          {
+            "pw_range_us": [
+              200.0,
+              200.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              8000.0,
+              8400.0
+            ],
+            "rf_pattern": "agile",
+            "pri_range_us": [
+              500.0,
+              500.0
+            ],
+            "pri_pattern": "fixed",
+            "pa_range_dbm": [
+              -35.0,
+              -30.0
+            ],
+            "doa_range_deg": [
+              35.0,
+              38.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 2,
+        "modes": [
+          {
+            "pw_range_us": [
+              190.0,
+              210.0
+            ],
+            "pw_pattern": "agile",
+            "rf_range_mhz": [
+              8300.0,
+              8500.0
+            ],
+            "rf_pattern": "stagger",
+            "pri_range_us": [
+              400.0,
+              600.0
+            ],
+            "pri_pattern": "d&s",
+            "pa_range_dbm": [
+              -40.0,
+              -32.0
+            ],
+            "doa_range_deg": [
+              36.0,
+              39.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 3,
+        "modes": [
+          {
+            "pw_range_us": [
+              100.0,
+              100.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              9000.0,
+              9000.0
+            ],
+            "rf_pattern": "fixed",
+            "pri_range_us": [
+              650.0,
+              750.0
+            ],
+            "pri_pattern": "stagger",
+            "pa_range_dbm": [
+              -45.0,
+              -36.0
+            ],
+            "doa_range_deg": [
+              37.0,
+              40.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      }
+    ],
+    "sequence_length": 400,
+    "mixed_samples": 200,
+    "condition_samples": 100,
+    "paper_table_status": "recovered_from_pdf_tables",
+    "notes": [
+      "Matches Table II in the paper.",
+      "Noise pulses are class 0, following the table layout."
+    ],
+    "num_signal_classes": 3,
+    "num_classes": 4,
+    "noise_label": 0
+  },
+  "experiment_2": {
+    "name": "experiment_2",
+    "description": "Single-function radar sorting with homotypic emitters 1 and 3.",
+    "targets": [
+      {
+        "label": 1,
+        "modes": [
+          {
+            "pw_range_us": [
+              200.0,
+              200.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              8000.0,
+              8400.0
+            ],
+            "rf_pattern": "agile",
+            "pri_range_us": [
+              500.0,
+              500.0
+            ],
+            "pri_pattern": "fixed",
+            "pa_range_dbm": [
+              -35.0,
+              -30.0
+            ],
+            "doa_range_deg": [
+              35.0,
+              38.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 2,
+        "modes": [
+          {
+            "pw_range_us": [
+              190.0,
+              210.0
+            ],
+            "pw_pattern": "agile",
+            "rf_range_mhz": [
+              8300.0,
+              8500.0
+            ],
+            "rf_pattern": "stagger",
+            "pri_range_us": [
+              400.0,
+              600.0
+            ],
+            "pri_pattern": "d&s",
+            "pa_range_dbm": [
+              -40.0,
+              -32.0
+            ],
+            "doa_range_deg": [
+              36.0,
+              39.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 3,
+        "modes": [
+          {
+            "pw_range_us": [
+              200.0,
+              200.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              8000.0,
+              8400.0
+            ],
+            "rf_pattern": "agile",
+            "pri_range_us": [
+              500.0,
+              500.0
+            ],
+            "pri_pattern": "fixed",
+            "pa_range_dbm": [
+              -39.0,
+              -36.0
+            ],
+            "doa_range_deg": [
+              39.0,
+              42.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 4,
+        "modes": [
+          {
+            "pw_range_us": [
+              100.0,
+              100.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              9000.0,
+              9000.0
+            ],
+            "rf_pattern": "fixed",
+            "pri_range_us": [
+              650.0,
+              750.0
+            ],
+            "pri_pattern": "stagger",
+            "pa_range_dbm": [
+              -45.0,
+              -36.0
+            ],
+            "doa_range_deg": [
+              37.0,
+              40.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      }
+    ],
+    "sequence_length": 400,
+    "mixed_samples": 200,
+    "condition_samples": 100,
+    "paper_table_status": "recovered_from_pdf_tables",
+    "notes": [
+      "Matches Table III in the paper."
+    ],
+    "num_signal_classes": 4,
+    "num_classes": 5,
+    "noise_label": 0
+  },
+  "experiment_3": {
+    "name": "experiment_3",
+    "description": "Multifunction radar sorting with targets 2 and 4 switching modes.",
+    "targets": [
+      {
+        "label": 1,
+        "modes": [
+          {
+            "pw_range_us": [
+              200.0,
+              200.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              8000.0,
+              8400.0
+            ],
+            "rf_pattern": "agile",
+            "pri_range_us": [
+              500.0,
+              1000.0
+            ],
+            "pri_pattern": "d&s",
+            "pa_range_dbm": [
+              -35.0,
+              -30.0
+            ],
+            "doa_range_deg": [
+              35.0,
+              38.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 2,
+        "modes": [
+          {
+            "pw_range_us": [
+              120.0,
+              120.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              8500.0,
+              8700.0
+            ],
+            "rf_pattern": "stagger",
+            "pri_range_us": [
+              500.0,
+              600.0
+            ],
+            "pri_pattern": "d&s",
+            "pa_range_dbm": [
+              -40.0,
+              -32.0
+            ],
+            "doa_range_deg": [
+              36.0,
+              39.0
+            ],
+            "dwell_repeats": 8
+          },
+          {
+            "pw_range_us": [
+              130.0,
+              150.0
+            ],
+            "pw_pattern": "stagger",
+            "rf_range_mhz": [
+              8800.0,
+              9100.0
+            ],
+            "rf_pattern": "agile",
+            "pri_range_us": [
+              600.0,
+              700.0
+            ],
+            "pri_pattern": "stagger",
+            "pa_range_dbm": [
+              -45.0,
+              -36.0
+            ],
+            "doa_range_deg": [
+              36.0,
+              39.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 3,
+        "modes": [
+          {
+            "pw_range_us": [
+              100.0,
+              100.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              9000.0,
+              9200.0
+            ],
+            "rf_pattern": "stagger",
+            "pri_range_us": [
+              700.0,
+              700.0
+            ],
+            "pri_pattern": "fixed",
+            "pa_range_dbm": [
+              -38.0,
+              -33.0
+            ],
+            "doa_range_deg": [
+              37.0,
+              40.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 4,
+        "modes": [
+          {
+            "pw_range_us": [
+              160.0,
+              180.0
+            ],
+            "pw_pattern": "stagger",
+            "rf_range_mhz": [
+              9400.0,
+              9400.0
+            ],
+            "rf_pattern": "fixed",
+            "pri_range_us": [
+              800.0,
+              900.0
+            ],
+            "pri_pattern": "stagger",
+            "pa_range_dbm": [
+              -37.0,
+              -32.0
+            ],
+            "doa_range_deg": [
+              38.0,
+              41.0
+            ],
+            "dwell_repeats": 8
+          },
+          {
+            "pw_range_us": [
+              180.0,
+              200.0
+            ],
+            "pw_pattern": "agile",
+            "rf_range_mhz": [
+              9600.0,
+              9800.0
+            ],
+            "rf_pattern": "stagger",
+            "pri_range_us": [
+              1000.0,
+              1000.0
+            ],
+            "pri_pattern": "fixed",
+            "pa_range_dbm": [
+              -34.0,
+              -28.0
+            ],
+            "doa_range_deg": [
+              38.0,
+              41.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      }
+    ],
+    "sequence_length": 400,
+    "mixed_samples": 200,
+    "condition_samples": 100,
+    "paper_table_status": "recovered_from_pdf_tables",
+    "notes": [
+      "Matches Table IV in the paper."
+    ],
+    "num_signal_classes": 4,
+    "num_classes": 5,
+    "noise_label": 0
+  },
+  "experiment_4": {
+    "name": "experiment_4",
+    "description": "Single-function radar sorting under jittered PRI conditions.",
+    "targets": [
+      {
+        "label": 1,
+        "modes": [
+          {
+            "pw_range_us": [
+              200.0,
+              200.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              8000.0,
+              8400.0
+            ],
+            "rf_pattern": "agile",
+            "pri_range_us": [
+              500.0,
+              500.0
+            ],
+            "pri_pattern": "fixed",
+            "pa_range_dbm": [
+              -35.0,
+              -30.0
+            ],
+            "doa_range_deg": [
+              35.0,
+              38.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 2,
+        "modes": [
+          {
+            "pw_range_us": [
+              190.0,
+              210.0
+            ],
+            "pw_pattern": "agile",
+            "rf_range_mhz": [
+              8300.0,
+              8500.0
+            ],
+            "rf_pattern": "stagger",
+            "pri_range_us": [
+              450.0,
+              550.0
+            ],
+            "pri_pattern": "jittered",
+            "pa_range_dbm": [
+              -40.0,
+              -32.0
+            ],
+            "doa_range_deg": [
+              36.0,
+              39.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 3,
+        "modes": [
+          {
+            "pw_range_us": [
+              100.0,
+              100.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              9000.0,
+              9000.0
+            ],
+            "rf_pattern": "fixed",
+            "pri_range_us": [
+              650.0,
+              750.0
+            ],
+            "pri_pattern": "stagger",
+            "pa_range_dbm": [
+              -45.0,
+              -36.0
+            ],
+            "doa_range_deg": [
+              37.0,
+              40.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 4,
+        "modes": [
+          {
+            "pw_range_us": [
+              160.0,
+              180.0
+            ],
+            "pw_pattern": "stagger",
+            "rf_range_mhz": [
+              9600.0,
+              9800.0
+            ],
+            "rf_pattern": "stagger",
+            "pri_range_us": [
+              800.0,
+              900.0
+            ],
+            "pri_pattern": "d&s",
+            "pa_range_dbm": [
+              -37.0,
+              -32.0
+            ],
+            "doa_range_deg": [
+              38.0,
+              41.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      }
+    ],
+    "sequence_length": 400,
+    "mixed_samples": 200,
+    "condition_samples": 100,
+    "paper_table_status": "recovered_from_pdf_tables",
+    "notes": [
+      "Matches Table V in the paper."
+    ],
+    "num_signal_classes": 4,
+    "num_classes": 5,
+    "noise_label": 0
+  },
+  "experiment_5": {
+    "name": "experiment_5",
+    "description": "Multifunction radar sorting under jittered PRI conditions.",
+    "targets": [
+      {
+        "label": 1,
+        "modes": [
+          {
+            "pw_range_us": [
+              200.0,
+              200.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              8000.0,
+              8400.0
+            ],
+            "rf_pattern": "agile",
+            "pri_range_us": [
+              500.0,
+              1000.0
+            ],
+            "pri_pattern": "d&s",
+            "pa_range_dbm": [
+              -35.0,
+              -30.0
+            ],
+            "doa_range_deg": [
+              35.0,
+              38.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 2,
+        "modes": [
+          {
+            "pw_range_us": [
+              90.0,
+              110.0
+            ],
+            "pw_pattern": "agile",
+            "rf_range_mhz": [
+              8300.0,
+              8500.0
+            ],
+            "rf_pattern": "stagger",
+            "pri_range_us": [
+              450.0,
+              550.0
+            ],
+            "pri_pattern": "jittered",
+            "pa_range_dbm": [
+              -39.0,
+              -32.0
+            ],
+            "doa_range_deg": [
+              36.0,
+              39.0
+            ],
+            "dwell_repeats": 8
+          },
+          {
+            "pw_range_us": [
+              120.0,
+              120.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              8500.0,
+              8700.0
+            ],
+            "rf_pattern": "stagger",
+            "pri_range_us": [
+              500.0,
+              600.0
+            ],
+            "pri_pattern": "d&s",
+            "pa_range_dbm": [
+              -40.0,
+              -32.0
+            ],
+            "doa_range_deg": [
+              36.0,
+              39.0
+            ],
+            "dwell_repeats": 8
+          },
+          {
+            "pw_range_us": [
+              130.0,
+              150.0
+            ],
+            "pw_pattern": "stagger",
+            "rf_range_mhz": [
+              8800.0,
+              9100.0
+            ],
+            "rf_pattern": "agile",
+            "pri_range_us": [
+              600.0,
+              700.0
+            ],
+            "pri_pattern": "stagger",
+            "pa_range_dbm": [
+              -45.0,
+              -36.0
+            ],
+            "doa_range_deg": [
+              36.0,
+              39.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 3,
+        "modes": [
+          {
+            "pw_range_us": [
+              100.0,
+              100.0
+            ],
+            "pw_pattern": "fixed",
+            "rf_range_mhz": [
+              9000.0,
+              9200.0
+            ],
+            "rf_pattern": "stagger",
+            "pri_range_us": [
+              700.0,
+              700.0
+            ],
+            "pri_pattern": "fixed",
+            "pa_range_dbm": [
+              -38.0,
+              -33.0
+            ],
+            "doa_range_deg": [
+              37.0,
+              40.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 4,
+        "modes": [
+          {
+            "pw_range_us": [
+              190.0,
+              210.0
+            ],
+            "pw_pattern": "agile",
+            "rf_range_mhz": [
+              9000.0,
+              9000.0
+            ],
+            "rf_pattern": "fixed",
+            "pri_range_us": [
+              650.0,
+              750.0
+            ],
+            "pri_pattern": "jittered",
+            "pa_range_dbm": [
+              -43.0,
+              -39.0
+            ],
+            "doa_range_deg": [
+              40.0,
+              43.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      },
+      {
+        "label": 5,
+        "modes": [
+          {
+            "pw_range_us": [
+              140.0,
+              160.0
+            ],
+            "pw_pattern": "agile",
+            "rf_range_mhz": [
+              9200.0,
+              9400.0
+            ],
+            "rf_pattern": "agile",
+            "pri_range_us": [
+              700.0,
+              800.0
+            ],
+            "pri_pattern": "jittered",
+            "pa_range_dbm": [
+              -34.0,
+              -29.0
+            ],
+            "doa_range_deg": [
+              38.0,
+              41.0
+            ],
+            "dwell_repeats": 8
+          },
+          {
+            "pw_range_us": [
+              160.0,
+              180.0
+            ],
+            "pw_pattern": "stagger",
+            "rf_range_mhz": [
+              9400.0,
+              9400.0
+            ],
+            "rf_pattern": "fixed",
+            "pri_range_us": [
+              800.0,
+              900.0
+            ],
+            "pri_pattern": "stagger",
+            "pa_range_dbm": [
+              -37.0,
+              -32.0
+            ],
+            "doa_range_deg": [
+              38.0,
+              41.0
+            ],
+            "dwell_repeats": 8
+          },
+          {
+            "pw_range_us": [
+              180.0,
+              200.0
+            ],
+            "pw_pattern": "agile",
+            "rf_range_mhz": [
+              9600.0,
+              9800.0
+            ],
+            "rf_pattern": "stagger",
+            "pri_range_us": [
+              1000.0,
+              1000.0
+            ],
+            "pri_pattern": "fixed",
+            "pa_range_dbm": [
+              -34.0,
+              -28.0
+            ],
+            "doa_range_deg": [
+              38.0,
+              41.0
+            ],
+            "dwell_repeats": 8
+          }
+        ]
+      }
+    ],
+    "sequence_length": 400,
+    "mixed_samples": 200,
+    "condition_samples": 100,
+    "paper_table_status": "recovered_from_pdf_tables",
+    "notes": [
+      "Matches Table VI in the paper."
+    ],
+    "num_signal_classes": 5,
+    "num_classes": 6,
+    "noise_label": 0
+  }
+}
